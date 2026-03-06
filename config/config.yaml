@@ -1,0 +1,15 @@
+bot:
+  name: trading-bot
+  dry_run: true  # Set to false to execute real trades
+
+exchange:
+  name: ""
+  api_key: ""    # Use environment variables in production
+  api_secret: ""
+
+strategy:
+  name: ""
+  interval: "1h"
+
+logging:
+  level: INFO
